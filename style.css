@@ -1,0 +1,90 @@
+:root {
+  --bg: #f3f4f6;
+  --text: #111827;
+  --card: #ffffff;
+  --accent: #4f46e5;
+}
+
+[data-theme="dark"] {
+  --bg: #020617;
+  --text: #e5e7eb;
+  --card: #020617;
+  --accent: #22d3ee;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  padding: 2rem;
+}
+
+.resume {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  max-width: 900px;
+  margin: auto;
+  background: var(--card);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+/* LEFT */
+.sidebar {
+  background: var(--accent);
+  color: white;
+  padding: 2rem;
+}
+
+.sidebar h1 {
+  font-size: 2rem;
+}
+
+.role {
+  opacity: 0.9;
+  margin-bottom: 1.5rem;
+}
+
+.sidebar h2 {
+  margin-top: 1.2rem;
+  font-size: 1.1rem;
+}
+
+.sidebar ul {
+  list-style: none;
+  margin-top: 0.5rem;
+}
+
+.sidebar li {
+  margin-bottom: 0.3rem;
+}
+
+/* RIGHT */
+.content {
+  padding: 2rem;
+  display: grid;
+  row-gap: 1.2rem;
+}
+
+.content h2 {
+  color: var(--accent);
+}
+
+/* THEME BUTTON */
+.theme-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  border: none;
+  font-size: 1.3rem;
+  padding: 0.5rem 0.7rem;
+  border-radius: 50%;
+  cursor: pointer;
+}
